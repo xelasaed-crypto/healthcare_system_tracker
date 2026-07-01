@@ -1,0 +1,15 @@
+# Virtual environment
+.venv/
+
+# Local database files
+*.db
+
+# Optional common extras (often useful)
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+.DS_Store
+.env
+.env.*
